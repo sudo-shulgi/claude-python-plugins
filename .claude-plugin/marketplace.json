@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "sudo-shulgi",
+  "description": "Claude Code plugins by sudo-shulgi.",
+  "owner": {
+    "name": "sudo-shulgi"
+  },
+  "plugins": [
+    {
+      "name": "pygate",
+      "description": "Ruff + ty + pytest quality gate for Python repos, enforced by hooks: ruff and ty block (whole repo), failing tests wake Claude from the background. Applies only where pyproject.toml has [tool.ruff]; ty where it also has [tool.ty]. Commands: /pygate:status, /pygate:doctor.",
+      "category": "quality",
+      "source": "./plugins/pygate"
+    }
+  ]
+}

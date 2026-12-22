@@ -1,0 +1,8 @@
+{
+  "name": "pygate",
+  "version": "0.1.0",
+  "description": "Ruff + ty + pytest quality gate for Python repos, enforced by hooks: ruff and ty block (whole repo), failing tests wake Claude from the background. Applies only where pyproject.toml has [tool.ruff]; ty where it also has [tool.ty]. Commands: /pygate:status, /pygate:doctor.",
+  "author": {
+    "name": "sudo-shulgi"
+  }
+}
